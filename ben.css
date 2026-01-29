@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background: rgb(0, 0, 0);
+  color: white;
+  text-align: center;
+  margin: 0;
+}
+
+h1 {
+  font-family: 'Public Sans', sans-serif;
+  font-size: 50px;
+  background: #166219;
+  color: rgb(0, 0, 0);
+  padding: 20px;
+}
+
+h3 {
+	bold: 10px;
+}
+
+
+.card {
+  border: 2px solid #32cd32; /* Ben 10 Green */
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  border-radius: 15px;
+  object-fit: cover; /* help to maximize the corner, para maging round din yung image*/
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background-color: #1A991E;
+}
+
+.info {
+  background: #166219;
+  color: black;
+  margin: 20px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px 165px;
+  background: black;
+  color: #ffffff;
+  cursor: pointer;
+  border-radius: 15px;
+}
+
+.container {
+  display: grid;
+  /* This creates 5 columns of equal width */
+  grid-template-columns: repeat(5, 1fr); 
+  gap: 20px; /* Space between the cards */
+  max-width: 1200px;
+  margin: 0 auto; /* Centers the whole gallery */
+  padding: 20px;
+}
